@@ -40,7 +40,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-#pnpm files
-pnpm-lock.yaml
-pnpm-workspace.yaml
-
+#tree 
+structure-test.txt
